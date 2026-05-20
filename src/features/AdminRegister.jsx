@@ -1,6 +1,6 @@
 import React from "react";
 import { Formik, Form, Field } from "formik";
-import { useRegisterMutation } from "../server/authApi";
+import { useRegisterMutation } from "../server/Authapi";
 import { useNavigate, Link } from "react-router-dom";
 import "./AdminLogin.css";
 

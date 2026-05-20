@@ -2,7 +2,7 @@ import React, { useState} from "react";
 
 import { Outlet } from "react-router-dom";
 
-import UserSidebar from "../components/UserSidebar";
+import UserSidebar from "../components/userSidebar.jsx";
 
 import "./UserDashboard.css";
 
