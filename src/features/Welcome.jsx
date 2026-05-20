@@ -10,7 +10,7 @@ export default function Welcome() {
         <h1>🏛️ JanVoice Portal</h1>
 
         <p>
-          Government Grievance Reporting System.<br />
+         Grievance Reporting System.<br />
           Report local issues and track status easily.
         </p>
 
