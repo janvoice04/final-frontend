@@ -10,7 +10,7 @@ import AdminHome from "./features/AdminHome";
 import ComplaintDetails from "./features/ComplaintDetails";
 
 import AdminComplaintsList from "./features/ComplaintsList";
-import UsersList from "./features/userslist";
+import UsersList from "./features/UsersList";
 import Settings from "./features/Settings";
 import UserLogin from "./features/UserLogin";
 import UserRegister from "./features/UserRegister"
