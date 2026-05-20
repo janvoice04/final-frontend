@@ -1,0 +1,147 @@
+.public-page {
+  padding: 20px;
+  min-height: 100vh;
+  background: #f4f7fb;
+}
+
+/* TOP CONTROLS */
+
+.admin-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+}
+
+.search-box {
+  flex: 1;
+  min-width: 250px;
+  padding: 12px 15px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  outline: none;
+  font-size: 15px;
+}
+
+.search-box:focus {
+  border-color: #2563eb;
+}
+
+/* FILTER BUTTONS */
+
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filter-buttons button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #e2e8f0;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.filter-buttons button:hover {
+  background: #cbd5e1;
+}
+
+.active-filter {
+  background: #2563eb !important;
+  color: white;
+}
+
+/* GRID */
+
+.list-grid {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(320px, 1fr));
+  gap: 20px;
+}
+
+/* CARD */
+
+.complaint-card {
+  background: white;
+  border-radius: 14px;
+  overflow: hidden;
+  box-shadow:
+    0 4px 12px rgba(0,0,0,0.08);
+
+  transition: 0.3s;
+}
+
+.complaint-card:hover {
+  transform: translateY(-5px);
+}
+
+/* IMAGE */
+
+.complaint-image {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* CONTENT */
+
+.card-body {
+  padding: 18px;
+}
+
+.card-body h2 {
+  margin-bottom: 10px;
+  color: #1e293b;
+}
+
+.card-body p {
+  margin: 8px 0;
+  color: #475569;
+  line-height: 1.5;
+}
+
+/* STATUS */
+
+.status {
+  font-weight: bold;
+  color: #2563eb;
+}
+
+/* SUPPORT BUTTON */
+
+.support-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 12px;
+  border: none;
+  border-radius: 10px;
+  background: #dc2626;
+  color: white;
+  font-size: 15px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.support-btn:hover {
+  background: #b91c1c;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 768px) {
+
+  .admin-controls {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .filter-buttons {
+    justify-content: center;
+  }
+}
